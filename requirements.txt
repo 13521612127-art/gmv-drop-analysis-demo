@@ -2,4 +2,7 @@ pandas
 numpy
 matplotlib
 scikit-learn
+statsmodels
 jupyter
+# Optional for the third forecasting model:
+# prophet

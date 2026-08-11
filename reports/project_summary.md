@@ -15,8 +15,8 @@ The dataset contains mock transaction-level records from January 2024 to Decembe
 - United States was the largest country contributor to the decline.
 - Order volume changed by -50.8% and AOV changed by -23.7% over the same period.
 - Active customers changed by -41.6%, supporting the order-volume diagnosis.
-- The forecasting section uses a lightweight linear regression model with trend and seasonality features to forecast the next six months.
+- The forecasting section compares ETS and SARIMA by default, with Prophet included automatically when the optional package is installed. In this synthetic run, SARIMA achieved the lowest holdout RMSE and was used for the six-month forecast.
 
 ## Interpretation
 
-Because the dataset is synthetic, these findings are not real business conclusions. They demonstrate how to structure a business analysis: define a baseline and drop period, decompose GMV into operational drivers, localize the decline by category and geography, and build a transparent forecasting baseline.
+Because the dataset is synthetic, these findings are not real business conclusions. They demonstrate how to structure a business analysis: define a baseline and drop period, decompose GMV into operational drivers, localize the decline by category and geography, compare forecasting models, and explain forecast limitations.
