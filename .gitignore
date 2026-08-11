@@ -1,0 +1,10 @@
+**pycache**/
+.ipynb_checkpoints/
+.DS_Store
+*.xlsx
+*.xls
+raw_data/
+real_data/
+confidential/
+.env
+.mplconfig/
